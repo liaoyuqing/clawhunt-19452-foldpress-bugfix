@@ -83,7 +83,8 @@ function verifyTrustedFiles() {
   for (const [relative, expected] of Object.entries(trusted.files)) {
     const absolute = path.join(appDir, relative);
     if (!fs.existsSync(absolute)) throw new Error(`trusted scaffold file missing: ${relative}`);
-    const actual = crypto.createHash("sha256").update(fs.readFileSync(absolute)).digest("hex");
+    const normalized = fs.readFileSync(absolute).toString("utf8").replace(/\r\n/g, "\n");
+    const actual = crypto.createHash("sha256").update(normalized, "utf8").digest("hex");
     if (actual !== expected) throw new Error(`trusted scaffold file changed: ${relative}`);
   }
   log(`trusted scaffold verified: ${Object.keys(trusted.files).length} files`);

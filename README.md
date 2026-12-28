@@ -24,6 +24,7 @@
 - 应用依赖：Next.js 15.5.31、React 19.1.10、better-sqlite3 13.2.0、TypeScript 5.9.3；版本由各目录的 `package-lock.json` 锁定。
 - 验证依赖：`verifier/` 下的 Playwright 1.66.1 与本地 Chromium。
 - 运行与验收代码不调用外部 API、不下载素材、不需要密钥或生产环境配置。首次 `npm ci` 与 `npx playwright install chromium` 需要网络。
+- 仓库根有 `.gitattributes`（`* text=auto eol=lf`）；Windows 默认设置检出也使用 LF。verifier 的先决文件哈希校验会先把 `\r\n` 归一为 `\n`，CRLF 工作区不会被误判为篡改。
 
 ## 快速开始：初始 workspace
 
