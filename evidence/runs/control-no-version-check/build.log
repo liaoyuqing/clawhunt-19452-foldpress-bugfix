@@ -1,0 +1,46 @@
+
+> foldpress-workspace@1.0.0 build
+> next build
+
+   ▲ Next.js 15.5.31
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 7.6s
+   Skipping linting
+   Checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/5) ...
+   Generating static pages (1/5) 
+   Generating static pages (2/5) 
+   Generating static pages (3/5) 
+ ✓ Generating static pages (5/5)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+┌ ○ /                                      847 B         106 kB
+├ ○ /_not-found                            143 B         102 kB
+├ ƒ /api/inventory                         143 B         102 kB
+├ ƒ /api/jobs                              143 B         102 kB
+├ ƒ /api/jobs/[id]                         143 B         102 kB
+├ ƒ /api/jobs/[id]/advance                 143 B         102 kB
+├ ƒ /api/quote                             143 B         102 kB
+├ ƒ /api/tracking/[token]                  143 B         102 kB
+├ ƒ /quote                                 164 B         105 kB
+├ ƒ /staff/board                         1.27 kB         106 kB
+├ ƒ /staff/inventory                       143 B         102 kB
+├ ƒ /staff/jobs                            586 B         108 kB
+├ ƒ /staff/jobs/[id]                       159 B         105 kB
+├ ƒ /staff/login                           160 B         105 kB
+├ ƒ /staff/new                           1.88 kB         104 kB
+└ ƒ /track/[token]                       1.08 kB         106 kB
++ First Load JS shared by all             102 kB
+  ├ chunks/01c5bdc2-3fb890c6e40cddda.js  54.2 kB
+  ├ chunks/276-b72745577e0355e0.js       45.6 kB
+  └ other shared chunks (total)          1.93 kB
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+npm warn Unknown env config "minimum-release-age". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.

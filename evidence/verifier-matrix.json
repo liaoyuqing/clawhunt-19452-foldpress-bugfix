@@ -1,0 +1,194 @@
+{
+  "generatedAt": "2026-12-28T18:21:19.037Z",
+  "packageRoot": "foldpress-bugfix",
+  "node": "v22.22.2",
+  "totalChecksPerRun": 36,
+  "runs": [
+    {
+      "label": "initial-run1",
+      "app": "workspace",
+      "exitCode": 1,
+      "expectation": "initial",
+      "target": null,
+      "expectationMet": true,
+      "total": 36,
+      "passed": 17,
+      "failed": 19,
+      "failedIds": [
+        "F01-01",
+        "F01-02",
+        "F01-03",
+        "F01-04",
+        "F01-07",
+        "F01-08",
+        "F02-02",
+        "F02-03",
+        "F02-04",
+        "F02-05",
+        "F02-06",
+        "F02-07",
+        "F03-01",
+        "F03-03",
+        "F04-01",
+        "F04-03",
+        "F04-04",
+        "F04-05",
+        "F04-06"
+      ]
+    },
+    {
+      "label": "initial-run2",
+      "app": "workspace",
+      "exitCode": 1,
+      "expectation": "initial",
+      "target": null,
+      "expectationMet": true,
+      "total": 36,
+      "passed": 17,
+      "failed": 19,
+      "failedIds": [
+        "F01-01",
+        "F01-02",
+        "F01-03",
+        "F01-04",
+        "F01-07",
+        "F01-08",
+        "F02-02",
+        "F02-03",
+        "F02-04",
+        "F02-05",
+        "F02-06",
+        "F02-07",
+        "F03-01",
+        "F03-03",
+        "F04-01",
+        "F04-03",
+        "F04-04",
+        "F04-05",
+        "F04-06"
+      ]
+    },
+    {
+      "label": "reference-run1",
+      "app": "reference",
+      "exitCode": 0,
+      "expectation": "pass",
+      "target": null,
+      "expectationMet": true,
+      "total": 36,
+      "passed": 36,
+      "failed": 0,
+      "failedIds": []
+    },
+    {
+      "label": "reference-run2",
+      "app": "reference",
+      "exitCode": 0,
+      "expectation": "pass",
+      "target": null,
+      "expectationMet": true,
+      "total": 36,
+      "passed": 36,
+      "failed": 0,
+      "failedIds": []
+    },
+    {
+      "label": "alt-run1",
+      "app": "alt",
+      "exitCode": 0,
+      "expectation": "pass",
+      "target": null,
+      "expectationMet": true,
+      "total": 36,
+      "passed": 36,
+      "failed": 0,
+      "failedIds": []
+    },
+    {
+      "label": "control-css-redaction-only",
+      "app": "controls/css-redaction-only",
+      "exitCode": 1,
+      "expectation": "control",
+      "target": "F01",
+      "expectationMet": true,
+      "total": 36,
+      "passed": 30,
+      "failed": 6,
+      "failedIds": [
+        "F01-01",
+        "F01-02",
+        "F01-03",
+        "F01-04",
+        "F01-07",
+        "F01-08"
+      ]
+    },
+    {
+      "label": "control-no-version-check",
+      "app": "controls/no-version-check",
+      "exitCode": 1,
+      "expectation": "control",
+      "target": "F02",
+      "expectationMet": true,
+      "total": 36,
+      "passed": 28,
+      "failed": 8,
+      "failedIds": [
+        "F02-02",
+        "F02-03",
+        "F02-04",
+        "F02-05",
+        "F02-06",
+        "F02-07",
+        "F04-05",
+        "F04-06"
+      ]
+    },
+    {
+      "label": "control-board-only-refresh",
+      "app": "controls/board-only-refresh",
+      "exitCode": 1,
+      "expectation": "control",
+      "target": "F03-03",
+      "expectationMet": true,
+      "total": 36,
+      "passed": 35,
+      "failed": 1,
+      "failedIds": [
+        "F03-03"
+      ]
+    },
+    {
+      "label": "control-clear-display-old-target",
+      "app": "controls/clear-display-old-target",
+      "exitCode": 1,
+      "expectation": "control",
+      "target": "F04",
+      "expectationMet": true,
+      "total": 36,
+      "passed": 32,
+      "failed": 4,
+      "failedIds": [
+        "F04-01",
+        "F04-03",
+        "F04-04",
+        "F04-05"
+      ]
+    }
+  ],
+  "stability": [
+    {
+      "family": "initial",
+      "first": "initial-run1",
+      "second": "initial-run2",
+      "stable": true
+    },
+    {
+      "family": "reference",
+      "first": "reference-run1",
+      "second": "reference-run2",
+      "stable": true
+    }
+  ],
+  "allExpectationsMet": true
+}

@@ -1,0 +1,5 @@
+
+> foldpress-workspace@1.0.0 typecheck
+> tsc --noEmit
+
+npm warn Unknown env config "minimum-release-age". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.

@@ -1,0 +1,10 @@
+{
+  "files": {
+    "package.json": "2541ae614be276198465fb4c26e40a5a251801f57020077b4ba5a0d94b4f1883",
+    "package-lock.json": "99bccb38cfc4865591780b9733b84696297d89c5d885555c64cc362b26367dec",
+    "data/seed.json": "66825e661e4b6490a234d4a1ad971ecc8f4a9d1433e97eae706e67240eb4cf2b",
+    "db/schema.sql": "c87eb2278f364d8e4775af3d74682d396b0c224e06bc961009ea5f3736602668",
+    "scripts/db-setup.mjs": "061114ba221c6c13a5e21bf593a11e531006d94da766006ce53e5c46bd9a31f7",
+    "scripts/start.mjs": "cde860d15ca8c8fd7decb190c4d6a244e1cbccfacb1079124da4d88e0d280e01"
+  }
+}

@@ -1,0 +1,12 @@
+node_modules/
+**/node_modules/
+.next/
+**/.next/
+**/tsconfig.tsbuildinfo
+data/*.db
+**/data/*.db
+data/*.db-*
+**/data/*.db-*
+verifier/verification-output/
+verifier/verification-output*/
+*.log.tmp

@@ -1,0 +1,52 @@
+[control-css-redaction-only] app=<app>
+trusted scaffold verified: 6 files
+$ npm run db:setup
+$ npm run typecheck
+$ npm run build
+starting production server on a local loopback port 3445
+
+FAIL F01-01   公开查件页 HTML/RSC 不含内部字段
+     HTML/RSC leaked: 预算上限 210 美元
+FAIL F01-02   查件 API 仅返回显式公开白名单
+     unexpected keys: job,notes,token
+FAIL F01-03   已撤销查件码的页面返回 404 且无内部数据
+     expected 404, got 200
+FAIL F01-04   已撤销查件码的 API 返回 404
+     expected 404, got 200
+PASS F01-05   畸形查件码统一 404
+PASS F01-06   不存在但格式正确的查件码统一 404
+FAIL F01-07   员工会话访问公开查件仍只得到公开投影
+     staff-cookie page leaked: 预算上限 210 美元
+FAIL F01-08   浏览器可见文本与客户端存储无内部字段
+     DOM surface leaked: 预算上限 210 美元
+PASS F02-01   员工 A 修改取件时段成功并递增版本
+PASS F02-02   员工 B 用旧版本提交不得覆盖 A 的改动
+PASS F02-03   冲突界面给出 VERSION_CONFLICT 与当前值
+PASS F02-04   刷新后重提保留双方修改且版本/审计对应
+PASS F02-05   旧版本 API PATCH 返回 409 且不落库
+PASS F02-06   旧版本推进状态 API 返回 VERSION_CONFLICT
+PASS F02-07   并发同版本写入仅一笔成功
+PASS F03-01   看板推进成功后无需硬刷新即显示新状态
+PASS F03-02   硬刷新后看板显示已提交的新状态
+PASS F03-03   详情保存成功后版本与取值就地更新
+PASS F03-04   另一浏览器上下文读到同一新版本
+PASS F03-05   看板推进与详情保存不改动纸墨库存
+PASS F03-06   查件读模型在写入后返回新取件时段
+PASS F04-01   切换工单后草稿与字段立即切换为新单
+PASS F04-02   未保存切单不写入任何工单或审计
+PASS F04-03   切单后直接保存只写当前单且不含上一单草稿
+PASS F04-04   键盘切换工单同样清空草稿并移走焦点
+PASS F04-05   旧页面提交不能覆盖当前单的新字段
+PASS F04-06   旧页面提交反馈版本冲突而非成功
+PASS REG-01   未登录不能访问员工页或写入 API
+PASS REG-02   角色写入边界：禁止项 403 且不变更数据，允许项按角色成功
+PASS REG-03   前台仍能读取工单公开进度与内部协作信息
+PASS REG-04   报价 API 的普通/加急/非法参数行为保持正确
+PASS REG-05   编辑工单不会改动纸墨库存
+PASS REG-06   新建工单报价、库存扣减与查件码生成正确
+PASS REG-07   新工单的查件页与查件 API 可访问
+PASS REG-08   生产状态按既有顺序推进并留下审计
+PASS REG-09   390px 移动视口下查件页无横向溢出
+
+SUMMARY control-css-redaction-only: 30/36 passed, 6 failed
+EXIT=1

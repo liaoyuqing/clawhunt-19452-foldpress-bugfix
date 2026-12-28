@@ -1,0 +1,7 @@
+
+> foldpress-workspace@1.0.0 db:setup
+> node scripts/db-setup.mjs
+
+FOLDPRESS database ready: <app>\data\foldpress.db
+{"employees":3,"customers":5,"jobs":5,"job_notes":10,"tracking_tokens":5,"inventory":6,"audit_log":7}
+npm warn Unknown env config "minimum-release-age". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.

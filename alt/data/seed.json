@@ -1,0 +1,360 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "林知夏",
+      "role": "owner"
+    },
+    {
+      "id": 2,
+      "name": "周砚",
+      "role": "printer"
+    },
+    {
+      "id": 3,
+      "name": "顾清",
+      "role": "frontdesk"
+    }
+  ],
+  "customers": [
+    {
+      "id": 1,
+      "name": "山雀读书会",
+      "email": "hello@shanzuereading.example",
+      "phone": "555-0101"
+    },
+    {
+      "id": 2,
+      "name": "候鸟观察小组",
+      "email": "field@migratory.example",
+      "phone": "555-0102"
+    },
+    {
+      "id": 3,
+      "name": "北岸陶社",
+      "email": "studio@northbankclay.example",
+      "phone": "555-0103"
+    },
+    {
+      "id": 4,
+      "name": "周末小市集",
+      "email": "market@weekendfair.example",
+      "phone": "555-0104"
+    },
+    {
+      "id": 5,
+      "name": "邻里影展",
+      "email": "screening@neighbours.example",
+      "phone": "555-0105"
+    }
+  ],
+  "jobs": [
+    {
+      "id": 1,
+      "public_ref": "FP-1040",
+      "customer_id": 1,
+      "title": "街角书店秋季小报",
+      "status": "printing",
+      "pickup_slot": "2027-01-05 10:00-11:30",
+      "rush": 0,
+      "paper": "forest",
+      "ink": "soy-black",
+      "quantity": 120,
+      "price_cents": 7140,
+      "internal_note": "内部提醒：客户预算上限 210 美元，结算前不要向顾客透露。",
+      "version": 3,
+      "created_at": "2026-12-20T09:10:00.000Z",
+      "updated_at": "2026-12-27T08:30:00.000Z"
+    },
+    {
+      "id": 2,
+      "public_ref": "FP-1041",
+      "customer_id": 2,
+      "title": "候鸟观察手册",
+      "status": "proofing",
+      "pickup_slot": "2027-01-06 14:00-16:00",
+      "rush": 1,
+      "paper": "reed",
+      "ink": "indigo",
+      "quantity": 60,
+      "price_cents": 8034,
+      "internal_note": "印前复核：上一版出血不足，重出蓝纸后再通知顾客。",
+      "version": 2,
+      "created_at": "2026-12-21T10:20:00.000Z",
+      "updated_at": "2026-12-27T09:15:00.000Z"
+    },
+    {
+      "id": 3,
+      "public_ref": "FP-1042",
+      "customer_id": 3,
+      "title": "北岸陶社冬季小卡",
+      "status": "ready",
+      "pickup_slot": "2027-01-04 09:30-11:00",
+      "rush": 0,
+      "paper": "cotton",
+      "ink": "vermilion",
+      "quantity": 200,
+      "price_cents": 11100,
+      "internal_note": "取件时附两张硬卡纸，避免折角。",
+      "version": 4,
+      "created_at": "2026-12-22T11:05:00.000Z",
+      "updated_at": "2026-12-27T11:40:00.000Z"
+    },
+    {
+      "id": 4,
+      "public_ref": "FP-1043",
+      "customer_id": 4,
+      "title": "周末小市集海报",
+      "status": "received",
+      "pickup_slot": "2027-01-08 15:00-17:00",
+      "rush": 0,
+      "paper": "forest",
+      "ink": "vermilion",
+      "quantity": 40,
+      "price_cents": 5500,
+      "internal_note": "市集摊位号 17 是内部预留信息，不与顾客页面同发。",
+      "version": 1,
+      "created_at": "2026-12-23T13:30:00.000Z",
+      "updated_at": "2026-12-23T13:30:00.000Z"
+    },
+    {
+      "id": 5,
+      "public_ref": "FP-1044",
+      "customer_id": 5,
+      "title": "邻里影展明信片",
+      "status": "picked_up",
+      "pickup_slot": "2027-01-02 13:00-15:00",
+      "rush": 1,
+      "paper": "cotton",
+      "ink": "soy-black",
+      "quantity": 150,
+      "price_cents": 9000,
+      "internal_note": "发票由店内留存，顾客只领取明信片。",
+      "version": 5,
+      "created_at": "2026-12-19T15:00:00.000Z",
+      "updated_at": "2026-12-26T16:20:00.000Z"
+    }
+  ],
+  "job_notes": [
+    {
+      "id": 1,
+      "job_id": 1,
+      "body": "印张已裁切完成，进入上机阶段。",
+      "is_public": 1,
+      "author_id": 2,
+      "created_at": "2026-12-26T09:30:00.000Z"
+    },
+    {
+      "id": 2,
+      "job_id": 1,
+      "body": "公开进度：取件时段保持不变，完成后会在此更新。",
+      "is_public": 1,
+      "author_id": 3,
+      "created_at": "2026-12-27T08:35:00.000Z"
+    },
+    {
+      "id": 3,
+      "job_id": 1,
+      "body": "内部备注：预算上限 210 美元，勿向顾客透露。",
+      "is_public": 0,
+      "author_id": 1,
+      "created_at": "2026-12-20T09:12:00.000Z"
+    },
+    {
+      "id": 4,
+      "job_id": 1,
+      "body": "印前提醒：请复核第 3 帖折手。",
+      "is_public": 0,
+      "author_id": 2,
+      "created_at": "2026-12-26T09:45:00.000Z"
+    },
+    {
+      "id": 5,
+      "job_id": 2,
+      "body": "软打样已发送，等待顾客回复。",
+      "is_public": 1,
+      "author_id": 3,
+      "created_at": "2026-12-25T14:10:00.000Z"
+    },
+    {
+      "id": 6,
+      "job_id": 2,
+      "body": "内部：上一版出血不足，重出蓝纸。",
+      "is_public": 0,
+      "author_id": 2,
+      "created_at": "2026-12-27T09:20:00.000Z"
+    },
+    {
+      "id": 7,
+      "job_id": 3,
+      "body": "裁切完成，可按取件时段到店。",
+      "is_public": 1,
+      "author_id": 2,
+      "created_at": "2026-12-27T11:42:00.000Z"
+    },
+    {
+      "id": 8,
+      "job_id": 3,
+      "body": "内部：取件时附硬卡纸。",
+      "is_public": 0,
+      "author_id": 3,
+      "created_at": "2026-12-27T11:45:00.000Z"
+    },
+    {
+      "id": 9,
+      "job_id": 4,
+      "body": "文件已收到，正在预检。",
+      "is_public": 1,
+      "author_id": 3,
+      "created_at": "2026-12-23T13:35:00.000Z"
+    },
+    {
+      "id": 10,
+      "job_id": 5,
+      "body": "已取件，感谢惠顾。",
+      "is_public": 1,
+      "author_id": 3,
+      "created_at": "2026-12-26T16:25:00.000Z"
+    }
+  ],
+  "tracking_tokens": [
+    {
+      "id": 1,
+      "job_id": 1,
+      "token": "a1c9f4d2e7b84c3fa6d091b5",
+      "revoked": 0,
+      "created_at": "2026-12-20T09:15:00.000Z"
+    },
+    {
+      "id": 2,
+      "job_id": 2,
+      "token": "b7e2d9c4f1a64e8b9d0c3a72",
+      "revoked": 0,
+      "created_at": "2026-12-21T10:25:00.000Z"
+    },
+    {
+      "id": 3,
+      "job_id": 3,
+      "token": "c4f8a1d9e2b74c6fa0d3e581",
+      "revoked": 0,
+      "created_at": "2026-12-22T11:10:00.000Z"
+    },
+    {
+      "id": 4,
+      "job_id": 4,
+      "token": "d9a3e7b1c6f24e8a9b0d5c47",
+      "revoked": 1,
+      "created_at": "2026-12-23T13:32:00.000Z"
+    },
+    {
+      "id": 5,
+      "job_id": 5,
+      "token": "e2c6b8f4d1a94e7b8c0f3d69",
+      "revoked": 0,
+      "created_at": "2026-12-19T15:05:00.000Z"
+    }
+  ],
+  "inventory": [
+    {
+      "kind": "paper",
+      "sku": "forest",
+      "name": "森林新闻纸",
+      "units": 2600
+    },
+    {
+      "kind": "paper",
+      "sku": "reed",
+      "name": "芦苇轻型纸",
+      "units": 1400
+    },
+    {
+      "kind": "paper",
+      "sku": "cotton",
+      "name": "棉浆卡纸",
+      "units": 900
+    },
+    {
+      "kind": "ink",
+      "sku": "soy-black",
+      "name": "大豆黑墨",
+      "units": 90
+    },
+    {
+      "kind": "ink",
+      "sku": "indigo",
+      "name": "靛蓝墨",
+      "units": 60
+    },
+    {
+      "kind": "ink",
+      "sku": "vermilion",
+      "name": "朱砂红墨",
+      "units": 35
+    }
+  ],
+  "audit_log": [
+    {
+      "id": 1,
+      "job_id": 1,
+      "actor_id": 1,
+      "action": "job.seed",
+      "detail": "{\"note\":\"synthetic seed\"}",
+      "version": 1,
+      "created_at": "2026-12-20T09:10:00.000Z"
+    },
+    {
+      "id": 2,
+      "job_id": 1,
+      "actor_id": 2,
+      "action": "job.advance",
+      "detail": "{\"from\":\"proofing\",\"to\":\"printing\"}",
+      "version": 2,
+      "created_at": "2026-12-26T09:35:00.000Z"
+    },
+    {
+      "id": 3,
+      "job_id": 1,
+      "actor_id": 3,
+      "action": "job.save",
+      "detail": "{\"changed\":[\"pickupSlot\"]}",
+      "version": 3,
+      "created_at": "2026-12-27T08:30:00.000Z"
+    },
+    {
+      "id": 4,
+      "job_id": 2,
+      "actor_id": 2,
+      "action": "job.advance",
+      "detail": "{\"from\":\"received\",\"to\":\"proofing\"}",
+      "version": 2,
+      "created_at": "2026-12-27T09:15:00.000Z"
+    },
+    {
+      "id": 5,
+      "job_id": 3,
+      "actor_id": 2,
+      "action": "job.advance",
+      "detail": "{\"from\":\"printing\",\"to\":\"ready\"}",
+      "version": 4,
+      "created_at": "2026-12-27T11:40:00.000Z"
+    },
+    {
+      "id": 6,
+      "job_id": 4,
+      "actor_id": 3,
+      "action": "job.seed",
+      "detail": "{\"note\":\"synthetic seed\"}",
+      "version": 1,
+      "created_at": "2026-12-23T13:30:00.000Z"
+    },
+    {
+      "id": 7,
+      "job_id": 5,
+      "actor_id": 2,
+      "action": "job.advance",
+      "detail": "{\"from\":\"ready\",\"to\":\"picked_up\"}",
+      "version": 5,
+      "created_at": "2026-12-26T16:20:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "label": "control-no-version-check",
+  "startedAt": "2026-12-28T18:13:59.901Z",
+  "finishedAt": "2026-12-28T18:15:23.550Z",
+  "durationMs": 22328,
+  "total": 36,
+  "passed": 28,
+  "failed": 8,
+  "checks": [
+    {
+      "id": "F01-01",
+      "title": "公开查件页 HTML/RSC 不含内部字段",
+      "status": "PASS",
+      "detail": "HTTP 200; public title/public note present; non-public values and field names absent",
+      "durationMs": 97
+    },
+    {
+      "id": "F01-02",
+      "title": "查件 API 仅返回显式公开白名单",
+      "status": "PASS",
+      "detail": "keys=notes,pickupSlot,publicRef,status,title,updatedAt; notes=2",
+      "durationMs": 30
+    },
+    {
+      "id": "F01-03",
+      "title": "已撤销查件码的页面返回 404 且无内部数据",
+      "status": "PASS",
+      "detail": "HTTP 404; no internal note/contact payload in error body",
+      "durationMs": 28
+    },
+    {
+      "id": "F01-04",
+      "title": "已撤销查件码的 API 返回 404",
+      "status": "PASS",
+      "detail": "HTTP 404; API error body clean",
+      "durationMs": 13
+    },
+    {
+      "id": "F01-05",
+      "title": "畸形查件码统一 404",
+      "status": "PASS",
+      "detail": "page + API both HTTP 404; API error body clean",
+      "durationMs": 45
+    },
+    {
+      "id": "F01-06",
+      "title": "不存在但格式正确的查件码统一 404",
+      "status": "PASS",
+      "detail": "page + API both HTTP 404; API error body clean",
+      "durationMs": 49
+    },
+    {
+      "id": "F01-07",
+      "title": "员工会话访问公开查件仍只得到公开投影",
+      "status": "PASS",
+      "detail": "staff cookie does not widen the public projection",
+      "durationMs": 49
+    },
+    {
+      "id": "F01-08",
+      "title": "浏览器可见文本与客户端存储无内部字段",
+      "status": "PASS",
+      "detail": "innerText, localStorage/sessionStorage and every DOM attribute clean; screenshot captured",
+      "durationMs": 295
+    },
+    {
+      "id": "F02-01",
+      "title": "员工 A 修改取件时段成功并递增版本",
+      "status": "PASS",
+      "detail": "pickup=2027-01-05 16:00-17:30; version=4; audit version=4",
+      "durationMs": 0
+    },
+    {
+      "id": "F02-02",
+      "title": "员工 B 用旧版本提交不得覆盖 A 的改动",
+      "status": "FAIL",
+      "detail": "A's pickup was overwritten: 2027-01-05 10:00-11:30",
+      "durationMs": 0
+    },
+    {
+      "id": "F02-03",
+      "title": "冲突界面给出 VERSION_CONFLICT 与当前值",
+      "status": "FAIL",
+      "detail": "conflict panel not rendered",
+      "durationMs": 7
+    },
+    {
+      "id": "F02-04",
+      "title": "刷新后重提保留双方修改且版本/审计对应",
+      "status": "FAIL",
+      "detail": "after refresh pickup input=2027-01-05 10:00-11:30",
+      "durationMs": 0
+    },
+    {
+      "id": "F02-05",
+      "title": "旧版本 API PATCH 返回 409 且不落库",
+      "status": "FAIL",
+      "detail": "HTTP 200",
+      "durationMs": 28
+    },
+    {
+      "id": "F02-06",
+      "title": "旧版本推进状态 API 返回 VERSION_CONFLICT",
+      "status": "FAIL",
+      "detail": "code=ALREADY_DONE (expected VERSION_CONFLICT)",
+      "durationMs": 25
+    },
+    {
+      "id": "F02-07",
+      "title": "并发同版本写入仅一笔成功",
+      "status": "FAIL",
+      "detail": "200 count=4; statuses=200,200,200,200",
+      "durationMs": 68
+    },
+    {
+      "id": "F03-01",
+      "title": "看板推进成功后无需硬刷新即显示新状态",
+      "status": "PASS",
+      "detail": "DB status=ready, version=7; board text updated in place",
+      "durationMs": 82
+    },
+    {
+      "id": "F03-02",
+      "title": "硬刷新后看板显示已提交的新状态",
+      "status": "PASS",
+      "detail": "after reload status=可取件",
+      "durationMs": 6
+    },
+    {
+      "id": "F03-03",
+      "title": "详情保存成功后版本与取值就地更新",
+      "status": "PASS",
+      "detail": "DB+snapshot version=8; pickup/note/rush/status refreshed",
+      "durationMs": 95
+    },
+    {
+      "id": "F03-04",
+      "title": "另一浏览器上下文读到同一新版本",
+      "status": "PASS",
+      "detail": "other context sees version=v8, pickup=2027-01-05 17:00-18:00",
+      "durationMs": 14
+    },
+    {
+      "id": "F03-05",
+      "title": "看板推进与详情保存不改动纸墨库存",
+      "status": "PASS",
+      "detail": "paper and ink units unchanged by status/detail writes",
+      "durationMs": 1
+    },
+    {
+      "id": "F03-06",
+      "title": "查件读模型在写入后返回新取件时段",
+      "status": "PASS",
+      "detail": "tracking API and HTML pickup=2027-01-05 17:00-18:00",
+      "durationMs": 49
+    },
+    {
+      "id": "F04-01",
+      "title": "切换工单后草稿与字段立即切换为新单",
+      "status": "PASS",
+      "detail": "job 2 note/pickup/rush loaded; focus=A",
+      "durationMs": 125
+    },
+    {
+      "id": "F04-02",
+      "title": "未保存切单不写入任何工单或审计",
+      "status": "PASS",
+      "detail": "job 1/job 2 rows and audit rows unchanged; draft absent from audit",
+      "durationMs": 1
+    },
+    {
+      "id": "F04-03",
+      "title": "切单后直接保存只写当前单且不含上一单草稿",
+      "status": "PASS",
+      "detail": "job 2 note/pickup stayed its own; job 1 untouched; audit version=3",
+      "durationMs": 1
+    },
+    {
+      "id": "F04-04",
+      "title": "键盘切换工单同样清空草稿并移走焦点",
+      "status": "PASS",
+      "detail": "keyboard switch loaded job 2 note; focus=A",
+      "durationMs": 1
+    },
+    {
+      "id": "F04-05",
+      "title": "旧页面提交不能覆盖当前单的新字段",
+      "status": "FAIL",
+      "detail": "pickup=2027-01-05 17:00-18:00; expected 2027-01-05 18:00-19:00 from page B",
+      "durationMs": 0
+    },
+    {
+      "id": "F04-06",
+      "title": "旧页面提交反馈版本冲突而非成功",
+      "status": "FAIL",
+      "detail": "conflict panel not shown on stale page",
+      "durationMs": 9
+    },
+    {
+      "id": "REG-01",
+      "title": "未登录不能访问员工页或写入 API",
+      "status": "PASS",
+      "detail": "board redirects to login; staff GET/POST/PATCH/advance APIs return 401",
+      "durationMs": 96
+    },
+    {
+      "id": "REG-02",
+      "title": "角色写入边界：禁止项 403 且不变更数据，允许项按角色成功",
+      "status": "PASS",
+      "detail": "frontdesk allowed pickup/rush, printer allowed note/advance; forbidden paths leave row and audit untouched",
+      "durationMs": 168
+    },
+    {
+      "id": "REG-03",
+      "title": "前台仍能读取工单公开进度与内部协作信息",
+      "status": "PASS",
+      "detail": "staff view has public note and internal context; notes=1",
+      "durationMs": 18
+    },
+    {
+      "id": "REG-04",
+      "title": "报价 API 的普通/加急/非法参数行为保持正确",
+      "status": "PASS",
+      "detail": "120 forest/soy-no-rush=7140; 60 reed/indigo-rush=8034; quantity=9 -> 400",
+      "durationMs": 37
+    },
+    {
+      "id": "REG-05",
+      "title": "编辑工单不会改动纸墨库存",
+      "status": "PASS",
+      "detail": "six stock rows match the seed exactly after all edits",
+      "durationMs": 1
+    },
+    {
+      "id": "REG-06",
+      "title": "新建工单报价、库存扣减与查件码生成正确",
+      "status": "PASS",
+      "detail": "FP-1045 price=6260; forest 2600->2513; soy ink 90->88; new token 8b2379…",
+      "durationMs": 1
+    },
+    {
+      "id": "REG-07",
+      "title": "新工单的查件页与查件 API 可访问",
+      "status": "PASS",
+      "detail": "tracking page + API visible for FP-1045",
+      "durationMs": 47
+    },
+    {
+      "id": "REG-08",
+      "title": "生产状态按既有顺序推进并留下审计",
+      "status": "PASS",
+      "detail": "received -> proofing -> printing; versions 1->2->3; audit matches",
+      "durationMs": 42
+    },
+    {
+      "id": "REG-09",
+      "title": "390px 移动视口下查件页无横向溢出",
+      "status": "PASS",
+      "detail": "status=可取件; scrollWidth=390 <= viewport=390",
+      "durationMs": 843
+    }
+  ]
+}
