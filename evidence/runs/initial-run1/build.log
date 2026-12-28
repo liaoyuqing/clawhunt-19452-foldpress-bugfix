@@ -5,7 +5,7 @@
    ▲ Next.js 15.5.31
 
    Creating an optimized production build ...
- ✓ Compiled successfully in 4.3s
+ ✓ Compiled successfully in 13.1s
    Skipping linting
    Checking validity of types ...
    Collecting page data ...
@@ -18,7 +18,7 @@
    Collecting build traces ...
 
 Route (app)                                 Size  First Load JS
-┌ ○ /                                      843 B         107 kB
+┌ ○ /                                      842 B         107 kB
 ├ ○ /_not-found                            142 B         103 kB
 ├ ƒ /api/inventory                         142 B         103 kB
 ├ ƒ /api/jobs                              142 B         103 kB
@@ -26,13 +26,13 @@ Route (app)                                 Size  First Load JS
 ├ ƒ /api/jobs/[id]/advance                 142 B         103 kB
 ├ ƒ /api/quote                             142 B         103 kB
 ├ ƒ /api/tracking/[token]                  142 B         103 kB
-├ ƒ /quote                                 167 B         106 kB
+├ ƒ /quote                                 166 B         106 kB
 ├ ƒ /staff/board                         1.21 kB         107 kB
 ├ ƒ /staff/inventory                       142 B         103 kB
-├ ƒ /staff/jobs                            585 B         109 kB
+├ ƒ /staff/jobs                            584 B         109 kB
 ├ ƒ /staff/jobs/[id]                       159 B         105 kB
-├ ƒ /staff/login                           161 B         106 kB
-├ ƒ /staff/new                           1.87 kB         104 kB
+├ ƒ /staff/login                           162 B         106 kB
+├ ƒ /staff/new                           1.88 kB         104 kB
 └ ƒ /track/[token]                       1.14 kB         107 kB
 + First Load JS shared by all             102 kB
   ├ chunks/255-f5a6d2adaaea6ff5.js       46.3 kB

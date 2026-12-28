@@ -41,12 +41,12 @@ PASS F03-04   另一浏览器上下文读到同一新版本
 PASS F03-05   看板推进与详情保存不改动纸墨库存
 PASS F03-06   查件读模型在写入后返回新取件时段
 FAIL F04-01   切换工单后草稿与字段立即切换为新单
-     note textarea="DRAFT-A-my7la5gl-8p7r"; expected job 2's own note
+     note textarea="DRAFT-A-my7php0z-hbjz"; expected job 2's own note
 PASS F04-02   未保存切单不写入任何工单或审计
 FAIL F04-03   切单后直接保存只写当前单且不含上一单草稿
-     job 2 note="DRAFT-A-my7la5gl-8p7r"; expected unchanged job 2 note
+     job 2 note="DRAFT-A-my7php0z-hbjz"; expected unchanged job 2 note
 FAIL F04-04   键盘切换工单同样清空草稿并移走焦点
-     note after keyboard switch="KEY-A-my7la5gl-8p7r"
+     note after keyboard switch="KEY-A-my7php0z-hbjz"
 FAIL F04-05   旧页面提交不能覆盖当前单的新字段
      pickup=2027-01-05 17:00-18:00; expected 2027-01-05 18:00-19:00 from page B
 FAIL F04-06   旧页面提交反馈版本冲突而非成功

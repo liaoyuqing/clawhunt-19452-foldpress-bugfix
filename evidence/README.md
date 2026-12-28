@@ -9,6 +9,8 @@ node run-all.mjs
 
 命令会依次构建并验证 `workspace/`（两次）、`reference/`（两次）、`alt/`（一次）与 `controls/` 四个对照，每次先重新初始化 SQLite 种子，再以生产构建启动应用。
 
+本目录的最终矩阵在 `core.autocrlf=true` 的全新默认 Windows clone 中运行 `node run-all.mjs --install` 生成（clone 目录名为 `clean-crlf`，因此 `verifier-matrix.json` 的 `packageRoot` 是 `clean-crlf`）；这轮修复了 CRLF 工作区导致 trusted hash 误报的问题，证据见下文“CRLF 专项复验”。
+
 ## 最终矩阵
 
 | 运行 | 应用 | 通过/总数 | 失败断言 | 预期 |
@@ -42,6 +44,11 @@ node run-all.mjs
 - 每轮 `screenshots/` 是 Playwright 真实页面截图（JPEG，降质仅用于减小体积）；`--no-screenshots` 用于第二次稳定性运行。
 - `build.log`、`typecheck.log`、`db-setup.log`、`orchestrator.log` 是每轮原始阶段输出；使用 `--no-build` 的 initial-run2 与 reference-run2 复用同一应用的已验证构建，因此没有新的 `build.log`/`typecheck.log`。`results.json` 的 `detail` 记录每项断言的实际观察值。
 - 应用日志中的回环地址已替换为 `local-test-server` 标签；本机工作路径替换为 `<app>`/`<package>`。
+
+## CRLF 专项复验
+
+- 仓库根的 `.gitattributes` 强制 LF；`verifier/run.mjs` 在 trusted hash 比较前把 `\r\n` 归一为 `\n`。
+- 额外将 `reference/` 下 6 个 trusted scaffold 文件（`package.json`、`package-lock.json`、`data/seed.json`、`db/schema.sql`、`scripts/db-setup.mjs`、`scripts/start.mjs`）改为 CRLF，再用 `--no-build` 跑 reference：`crlf-reference-check/orchestrator.log` 显示 `trusted scaffold verified: 6 files`，`results.json` 为 36/36，退出码 0。
 
 ## 未运行的检查
 

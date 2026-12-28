@@ -5,7 +5,7 @@
    ▲ Next.js 15.5.31
 
    Creating an optimized production build ...
- ✓ Compiled successfully in 7.6s
+ ✓ Compiled successfully in 21.9s
    Skipping linting
    Checking validity of types ...
    Collecting page data ...
@@ -18,25 +18,25 @@
    Collecting build traces ...
 
 Route (app)                                 Size  First Load JS
-┌ ○ /                                      847 B         106 kB
-├ ○ /_not-found                            143 B         102 kB
-├ ƒ /api/inventory                         143 B         102 kB
-├ ƒ /api/jobs                              143 B         102 kB
-├ ƒ /api/jobs/[id]                         143 B         102 kB
-├ ƒ /api/jobs/[id]/advance                 143 B         102 kB
-├ ƒ /api/quote                             143 B         102 kB
-├ ƒ /api/tracking/[token]                  143 B         102 kB
-├ ƒ /quote                                 164 B         105 kB
-├ ƒ /staff/board                         1.27 kB         106 kB
-├ ƒ /staff/inventory                       143 B         102 kB
-├ ƒ /staff/jobs                            586 B         108 kB
+┌ ○ /                                      841 B         107 kB
+├ ○ /_not-found                            142 B         103 kB
+├ ƒ /api/inventory                         142 B         103 kB
+├ ƒ /api/jobs                              142 B         103 kB
+├ ƒ /api/jobs/[id]                         142 B         103 kB
+├ ƒ /api/jobs/[id]/advance                 142 B         103 kB
+├ ƒ /api/quote                             142 B         103 kB
+├ ƒ /api/tracking/[token]                  142 B         103 kB
+├ ƒ /quote                                 166 B         106 kB
+├ ƒ /staff/board                         1.27 kB         107 kB
+├ ƒ /staff/inventory                       142 B         103 kB
+├ ƒ /staff/jobs                            586 B         109 kB
 ├ ƒ /staff/jobs/[id]                       159 B         105 kB
-├ ƒ /staff/login                           160 B         105 kB
-├ ƒ /staff/new                           1.88 kB         104 kB
-└ ƒ /track/[token]                       1.08 kB         106 kB
+├ ƒ /staff/login                           162 B         106 kB
+├ ƒ /staff/new                           1.87 kB         104 kB
+└ ƒ /track/[token]                       1.07 kB         107 kB
 + First Load JS shared by all             102 kB
-  ├ chunks/01c5bdc2-3fb890c6e40cddda.js  54.2 kB
-  ├ chunks/276-b72745577e0355e0.js       45.6 kB
+  ├ chunks/255-a2419f74ea965125.js       46.3 kB
+  ├ chunks/4bd1b696-928e4956cf34d3e6.js  54.2 kB
   └ other shared chunks (total)          1.93 kB
 
 
